@@ -1,6 +1,0 @@
-Описание класса BinarySearch
-<code java>
-class BinarySearch
-    public int []arrKeys;
-    public int size;
-</code>

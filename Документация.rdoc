@@ -1,0 +1,10 @@
+Описание класса BinarySearch<br/>
+
+
+
+<pre><code java>
+class BinarySearch{
+    public int []arrKeys;
+    public int size
+}
+</code></pre>
