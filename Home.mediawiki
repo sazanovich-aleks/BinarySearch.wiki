@@ -1,9 +1,0 @@
-Welcome to the BinarySearch wiki!
-<br />
-<code php><?php
-class Test{
-     public $name;
-     public $last_name;
-}
-?>
-</code>
